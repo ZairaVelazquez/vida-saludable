@@ -1,0 +1,278 @@
+body {
+    background-color: #F8F4E1;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+    margin: 0;
+}
+
+.navbar {
+    background-color: #4B8300;
+    padding: 10px 0;
+    margin-bottom: 15px;
+}
+
+.dgeti {
+    width: 50px;
+    height: 50px;
+    margin-left: 30px;
+    border-radius: 5px;
+}
+
+.link {
+    display: flex;
+    font-size: 22px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    align-items: center;
+    gap: 10px;
+}
+.encuadre h1 {
+    font-size: 50px;
+    color: #F8F4E1; 
+    background-color: #B95846; 
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.encuadre h2 {
+    padding: 10px;
+    font-family: cursive;
+    text-align: center;
+    margin: 5px auto; 
+    background-color: #EAE0A0; 
+}
+
+.datos, .temas {
+    font-size: 20px; 
+    max-width: 800px; 
+    margin: 20px auto;  
+    padding: 20px;
+    border: 1px solid #A65E47;
+    border-radius: 5px;
+}
+
+.datos {
+    text-align: center;
+}
+
+.datos h4, .temas h4 {
+    font-size: 1.2em;
+    color: #4B8300; 
+}
+
+.datos ul, .temas ul {
+    list-style: none; 
+    padding: 0;
+}
+
+.temas a {
+    color: #A65E47;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.temas a:hover {
+    color: #4B8300;
+}
+
+
+.logo {
+    width: 300px;
+    height: 300px;
+    display: block;
+    margin: 20px auto 0 auto;
+    border-radius: 10px;
+}
+
+.uno {
+    background-color: #4B8300;
+    color: white;
+    text-align: center;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 30px;
+    margin-top: 0;
+}
+
+.uno h1 {
+    font-size: 36px;
+    margin: 0;
+}
+
+.dos {
+    background-color: #A65E47;
+    font-size: 22px;
+    color: white;
+    margin: 20px 0;
+    padding: 15px;
+    max-width: 500px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.tres, .cuatro, .cinco, .seis, .siete {
+    background-color: #EAE0A0;
+    padding: 25px;
+    font-size: 18px;
+    border: 1px solid #B95846;
+    border-radius: 5px;
+    box-sizing: border-box; 
+    max-width: 100%;
+    margin: 25px 0;
+}
+
+.tres img, .cuatro img, .cinco img, .seis img, .siete img {
+    max-width: 500px;
+    height: auto;
+    margin: 10px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+.tres p strong, .cuatro p strong, .cinco p strong, .seis p strong, .siete p strong {
+    color: #4B8300;
+}
+
+.tres ul, .cuatro ul, .cinco ul, .seis ul, .siete ul {
+    list-style-type: square;
+    padding-left: 25px;
+}
+
+.contenido {
+    max-width: 1200px;
+    margin: 20px ; 
+    overflow: hidden; 
+}
+
+/* REGLAS COMPARTIDAS PARA AMBOS BLOQUES FLOTANTES */
+.tabla-contenido, .contacto {
+    float: right;
+    width: 25%;
+    margin-left: 10px;
+    background-color: #EAE0A0; /* Fondo */
+    border: 1px solid #A65E47; /* Borde */
+    padding: 15px;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* REGLAS ESPECÍFICAS PARA EL ÍNDICE */
+.tabla-contenido, .contacto {
+    margin-top: 100px;
+    margin-bottom: 0;
+    font-size: 16px;
+}
+
+.tabla-contenido h2, .contacto h2, .contacto h3 {
+    color: #A65E47;
+    font-size: 1.2em;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+.tabla-contenido a {
+    color: #4B8300;
+}
+
+.contacto a {
+    color: #4B8300; 
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contacto a:hover {
+    background-color: #B95846;
+}
+
+.info {
+    width: 70%;
+    float: left;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 0;
+    border-top: 1px solid #ccc;
+    margin-top: 30px;
+}
+
+footer button {
+    background-color: #A65E47;
+    border: none;
+    padding: 12px 25px;
+    margin: 0 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+footer button a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer button:hover {
+    background-color: #B95846;
+}
+.dos.boton-formulario {
+    background-color: #A65E47;
+    font-size: 25px; 
+    color: white; 
+    margin: 20px auto;
+    padding: 10px;
+    max-width: 500px;
+    text-align: center;
+    border-radius: 5px;
+    display: block; 
+    text-decoration: none; 
+}
+
+.dos.boton-formulario h3 {
+    color: white; 
+    margin: 0; 
+    padding: 0;
+    font-size: 1.1em;
+}
+
+.dos.boton-formulario:hover {
+    background-color: #B95846; 
+}
+@media screen and (max-width: 768px) {
+    
+        .tabla-contenido, .info, .contacto{
+        float: none; 
+        width: 100%; 
+        margin-left: 0;
+        padding: 10px; 
+        box-sizing: border-box; 
+    }
+
+    .contenido {
+        max-width: 95%; 
+        margin: 10px auto;
+        padding: 0 10px; 
+    }
+    
+    .tres, .cuatro, .cinco, .seis, .siete {
+        max-width: 100%;
+        margin: 15px 0;
+    }
+    
+    .uno h1 {
+        font-size: 28px;
+    }
+    
+    .dos {
+        max-width: 90%; 
+        font-size: 20px;
+    }
+
+    img {
+        max-width: 100%; 
+        height: auto; 
+    }
+}
